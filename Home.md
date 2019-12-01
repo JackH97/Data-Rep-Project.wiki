@@ -9,6 +9,8 @@ For My Players Submitted Page it has players on it coming from my database saved
 
 
 My Create Player Gives the user the function to add new players to the database
+![image](https://user-images.githubusercontent.com/37179000/69922048-590b9980-1490-11ea-803c-a0c5de4dced1.png)
+
 
 
 
