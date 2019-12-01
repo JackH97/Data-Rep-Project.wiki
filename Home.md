@@ -2,4 +2,10 @@ Welcome to the wiki page for my Data-Rep-Project
 
 I decided to create an App involved with Rugby Players as the main Concept for it.
 
+For my HomePage I have a NavBar with my different Sections for my app. I also have a SlideShow with different players on it and if you click the image it brings you to the wiki page of that player.
+![image](https://user-images.githubusercontent.com/37179000/69921832-147efe80-148e-11ea-91d0-2fab53afec3e.png)
+
+For My Players Submitted Page it has players on it coming from my database saved online and shows the name, Date Of Birth and a picture of the player.
+
+
 
