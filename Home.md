@@ -14,7 +14,9 @@ My Create Player Gives the user the function to add new players to the database
 
 ![image](https://user-images.githubusercontent.com/37179000/69922048-590b9980-1490-11ea-803c-a0c5de4dced1.png)
 
+My Contact Us Page lets the user input info that is sent to the server for the user in control of the app
 
+![image](https://user-images.githubusercontent.com/37179000/69922206-3aa69d80-1492-11ea-9f7b-17a13a47163b.png)
 
 
 
