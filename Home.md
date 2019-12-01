@@ -8,4 +8,7 @@ For my HomePage I have a NavBar with my different Sections for my app. I also ha
 For My Players Submitted Page it has players on it coming from my database saved online and shows the name, Date Of Birth and a picture of the player.
 
 
+My Create Player Gives the user the function to add new players to the database
+
+
 
